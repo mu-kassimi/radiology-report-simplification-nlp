@@ -1,0 +1,17 @@
+# Environnements virtuels & caches Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Poids binaires lourds du modèle
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+
+# Fichiers système
+.DS_Store
+Thumbs.db

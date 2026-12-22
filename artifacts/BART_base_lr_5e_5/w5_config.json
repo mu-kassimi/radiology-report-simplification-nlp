@@ -1,0 +1,10 @@
+{
+  "decoding": {
+    "num_beams": 4,
+    "no_repeat_ngram_size": 0
+  },
+  "prefix": "",
+  "base_model": "facebook/bart-base",
+  "lr": 5e-05,
+  "epochs": 2
+}
